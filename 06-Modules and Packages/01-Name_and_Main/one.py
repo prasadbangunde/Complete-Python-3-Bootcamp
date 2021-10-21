@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 def func():
     print("func() ran in one.py")
 
